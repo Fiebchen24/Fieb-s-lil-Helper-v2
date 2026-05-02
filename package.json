@@ -1,0 +1,18 @@
+{
+  "name": "fiebs-little-helper",
+  "version": "3.1.0",
+  "description": "Fiebs Little Helper with events, giveaways, invites, payments, penalties, event bans and dashboard. No subs or roster modules.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "deploy": "node deploy-commands.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.18.0",
+    "dotenv": "^16.4.7",
+    "node-fetch": "^2.7.0"
+  },
+  "engines": {
+    "node": ">=18.17.0"
+  }
+}

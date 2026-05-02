@@ -1,0 +1,214 @@
+{
+  "invites": [
+    {
+      "id": 1,
+      "inviter_id": "1125420205565280379",
+      "inviter_username": "sxkiwi_",
+      "invited_id": "1458839657054732326",
+      "invited_username": "userrrrrrr.uwu",
+      "invite_code": "bwXuskbw",
+      "reward_processed": false,
+      "created_at": "2026-04-28T16:15:56.584Z"
+    },
+    {
+      "id": 2,
+      "inviter_id": "1125420205565280379",
+      "inviter_username": "sxkiwi_",
+      "invited_id": "1345148927086690336",
+      "invited_username": "kiritofnbr",
+      "invite_code": "EmZmnwHg",
+      "reward_processed": false,
+      "created_at": "2026-04-28T16:23:42.418Z"
+    },
+    {
+      "id": 3,
+      "inviter_id": "931873718328762399",
+      "inviter_username": "fiebchen24",
+      "invited_id": "1373372542198349868",
+      "invited_username": "bettercallpoe",
+      "invite_code": "mBmvzfy8",
+      "reward_processed": false,
+      "created_at": "2026-04-28T16:26:53.263Z"
+    },
+    {
+      "id": 4,
+      "inviter_id": "931873718328762399",
+      "inviter_username": "fiebchen24",
+      "invited_id": "952681169768579222",
+      "invited_username": "ztagfn1",
+      "invite_code": "4YtFJuF2",
+      "reward_processed": false,
+      "created_at": "2026-04-28T16:28:39.678Z"
+    },
+    {
+      "id": 5,
+      "inviter_id": "931873718328762399",
+      "inviter_username": "fiebchen24",
+      "invited_id": "1446448256929366149",
+      "invited_username": "ufophantom",
+      "invite_code": "4YtFJuF2",
+      "reward_processed": false,
+      "created_at": "2026-04-28T16:29:53.698Z"
+    },
+    {
+      "id": 6,
+      "inviter_id": "931873718328762399",
+      "inviter_username": "fiebchen24",
+      "invited_id": "799912898633662474",
+      "invited_username": ".pivox",
+      "invite_code": "4YtFJuF2",
+      "reward_processed": false,
+      "created_at": "2026-04-28T16:29:57.357Z"
+    },
+    {
+      "id": 7,
+      "inviter_id": "931873718328762399",
+      "inviter_username": "fiebchen24",
+      "invited_id": "1212427089572012032",
+      "invited_username": "dsz1nerex9",
+      "invite_code": "4YtFJuF2",
+      "reward_processed": false,
+      "created_at": "2026-04-28T16:37:07.017Z"
+    },
+    {
+      "id": 8,
+      "inviter_id": "935884146360872990",
+      "inviter_username": "juuman2",
+      "invited_id": "1299515850101100598",
+      "invited_username": "juippii_",
+      "invite_code": "YDywmvbWn",
+      "reward_processed": false,
+      "created_at": "2026-04-28T16:44:45.529Z"
+    },
+    {
+      "id": 9,
+      "inviter_id": "1287238557836251176",
+      "inviter_username": "whyamplaying",
+      "invited_id": "536514844992471072",
+      "invited_username": "unm4tchable",
+      "invite_code": "HfuT34xZ",
+      "reward_processed": false,
+      "created_at": "2026-04-28T16:47:42.876Z"
+    },
+    {
+      "id": 10,
+      "inviter_id": "892657363537002547",
+      "inviter_username": "okt333",
+      "invited_id": "872426345320304711",
+      "invited_username": "sradr",
+      "invite_code": "6SWTpSGNQ",
+      "reward_processed": false,
+      "created_at": "2026-04-28T16:52:00.028Z"
+    },
+    {
+      "id": 11,
+      "inviter_id": "931873718328762399",
+      "inviter_username": "fiebchen24",
+      "invited_id": "1287052167181500526",
+      "invited_username": "clappedbyjack",
+      "invite_code": "4YtFJuF2",
+      "reward_processed": false,
+      "created_at": "2026-04-28T16:53:58.204Z"
+    },
+    {
+      "id": 12,
+      "inviter_id": "1023493951761694801",
+      "inviter_username": "mercy__1294",
+      "invited_id": "978725267319193640",
+      "invited_username": "paciobig",
+      "invite_code": "2XPjzbFP2",
+      "reward_processed": false,
+      "created_at": "2026-04-28T16:57:43.870Z"
+    },
+    {
+      "id": 13,
+      "inviter_id": "1023493951761694801",
+      "inviter_username": "mercy__1294",
+      "invited_id": "711689765849923715",
+      "invited_username": "belafr1",
+      "invite_code": "2XPjzbFP2",
+      "reward_processed": false,
+      "created_at": "2026-04-28T17:01:11.314Z"
+    },
+    {
+      "id": 14,
+      "inviter_id": "1304122175703224340",
+      "inviter_username": "koshmaarfn34",
+      "invited_id": "1007294252163801219",
+      "invited_username": "ig_hakaiftn",
+      "invite_code": "gtJjnf5M",
+      "reward_processed": false,
+      "created_at": "2026-04-28T17:06:59.361Z"
+    },
+    {
+      "id": 15,
+      "inviter_id": "931873718328762399",
+      "inviter_username": "fiebchen24",
+      "invited_id": "1327102102027108414",
+      "invited_username": "dswayy7",
+      "invite_code": "4YtFJuF2",
+      "reward_processed": false,
+      "created_at": "2026-04-28T17:20:02.202Z"
+    },
+    {
+      "id": 16,
+      "inviter_id": "931873718328762399",
+      "inviter_username": "fiebchen24",
+      "invited_id": "399191609494863873",
+      "invited_username": "smrj",
+      "invite_code": "4YtFJuF2",
+      "reward_processed": false,
+      "created_at": "2026-04-28T17:30:08.891Z"
+    },
+    {
+      "id": 17,
+      "inviter_id": "799912898633662474",
+      "inviter_username": ".pivox",
+      "invited_id": "1318284621405880413",
+      "invited_username": "louison5000_39129",
+      "invite_code": "tdFMVZ3yP",
+      "reward_processed": false,
+      "created_at": "2026-04-28T17:54:47.838Z"
+    },
+    {
+      "id": 18,
+      "inviter_id": "931873718328762399",
+      "inviter_username": "fiebchen24",
+      "invited_id": "530909947827847170",
+      "invited_username": "titusxe",
+      "invite_code": "4YtFJuF2",
+      "reward_processed": false,
+      "created_at": "2026-04-28T17:55:21.351Z"
+    },
+    {
+      "id": 19,
+      "inviter_id": "530909947827847170",
+      "inviter_username": "titusxe",
+      "invited_id": "856593398710534155",
+      "invited_username": "nimpytv",
+      "invite_code": "Jqk5jWaF",
+      "reward_processed": false,
+      "created_at": "2026-04-28T18:01:37.037Z"
+    },
+    {
+      "id": 20,
+      "inviter_id": "931873718328762399",
+      "inviter_username": "fiebchen24",
+      "invited_id": "1496295924291469464",
+      "invited_username": "pryncyus.",
+      "invite_code": "4YtFJuF2",
+      "reward_processed": false,
+      "created_at": "2026-04-28T19:09:14.502Z"
+    },
+    {
+      "id": 21,
+      "inviter_id": "1496295924291469464",
+      "inviter_username": "pryncyus.",
+      "invited_id": "867207719895171126",
+      "invited_username": "mask_barra",
+      "invite_code": "ne3WGVAG9",
+      "reward_processed": false,
+      "created_at": "2026-04-28T19:10:28.647Z"
+    }
+  ]
+}
